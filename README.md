@@ -20,7 +20,7 @@
 ### 🎮 Game Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=unity,cs" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,godot" />
 </p>
 
 ### 💻 Programming Languages
