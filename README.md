@@ -32,7 +32,7 @@
 ### 🚀 Frameworks & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,laravel,spring,phaser3,threejs" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,laravel,spring,threejs" />
 </p>
 
 <p>
